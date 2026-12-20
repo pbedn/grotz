@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>org.grotz.Grotz</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <name>Grotz</name>
+  <summary>Play Z-machine interactive fiction</summary>
+  <description>
+    <p>Play classic text adventures and other Z-machine interactive fiction in a reading window with configurable fonts and color palettes. Type your commands, search the transcript, or look up game details.</p>
+    <p>Open your own Z-machine story files. Compatible stories can display artwork from accompanying resource files.</p>
+  </description>
+  <developer id="org.grotz">
+    <name>The Grotz Project</name>
+  </developer>
+  <launchable type="desktop-id">org.grotz.Grotz.desktop</launchable>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="0.2.6" date="2026-12-20">
+      <description>
+        <p>The desktop command prompt grows as you type to keep longer commands visible.</p>
+      </description>
+    </release>
+    <release version="0.2.5" date="2026-12-20">
+      <description>
+        <p>Story Information now includes game details and a link to the IFDB listing. The separate Story Guide and walkthrough features have been removed.</p>
+      </description>
+    </release>
+    <release version="0.2.4" date="2026-12-20">
+      <description>
+        <p>Story Information shows the original file path for stories opened through the Flatpak file chooser.</p>
+      </description>
+    </release>
+    <release version="0.2.3" date="2026-12-11">
+      <description>
+        <p>Longer commands remain visible in the desktop prompt.</p>
+      </description>
+    </release>
+    <release version="0.2.2" date="2026-12-11">
+      <description>
+        <p>Recent Stories and Flatpak workflow improvements.</p>
+        <ul>
+          <li>Show the original file path for stories opened through the Flatpak file chooser.</li>
+          <li>Use separate scripts to build a distributable bundle or quickly update a local installation.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.2.1" date="2026-12-11">
+      <description>
+        <p>Desktop command and status display improvements.</p>
+        <ul>
+          <li>Type longer commands and sentences at the story prompt.</li>
+          <li>Center the game status display above the game content, including fullscreen.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.2.0" date="2026-12-10">
+      <description>
+        <p>Desktop reading and keyboard improvements.</p>
+        <ul>
+          <li>Continue long turns one page at a time with the More button, Enter, or Space.</li>
+          <li>Type directly at the story prompt. Focus returns there after clicks in the reading area and when menus and dialogs close.</li>
+          <li>Adjust cursor width and blinking with a live preview in Preferences.</li>
+          <li>Hide the header bar during fullscreen play with F11.</li>
+          <li>See the same story title and release in the header and Recent Stories. Long titles and paths wrap in the recent list.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.1.0" date="2026-12-10">
+      <description>
+        <p>Initial release for Linux.</p>
+        <ul>
+          <li>Play Z-machine stories on the GNOME desktop or in a terminal.</li>
+          <li>Open bundled Blorb artwork and play graphical Version 6 stories.</li>
+          <li>Reopen recent stories and keep separate Quetzal saves for each story.</li>
+          <li>Customize reading fonts and colors, or consult spoiler-free story guides.</li>
+        </ul>
+      </description>
+    </release>
+  </releases>
+</component>

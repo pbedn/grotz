@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gresources>
+  <gresource prefix="/org/grotz/Grotz">
+    <file>org.grotz.Grotz.metainfo.xml</file>
+    <file alias="icons/scalable/apps/org.grotz.Grotz.svg">org.grotz.Grotz.svg</file>
+  </gresource>
+</gresources>

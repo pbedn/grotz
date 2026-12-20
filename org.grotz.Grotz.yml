@@ -1,0 +1,46 @@
+app-id: org.grotz.Grotz
+runtime: org.gnome.Platform
+runtime-version: '51'
+sdk: org.gnome.Sdk
+sdk-extensions:
+  - org.freedesktop.Sdk.Extension.golang
+command: grotz-desktop
+
+finish-args:
+  - --socket=wayland
+  - --socket=fallback-x11
+  - --share=ipc
+  - --device=dri
+  - --share=network
+  - --filesystem=xdg-documents/Grotz:ro
+
+build-options:
+  append-path: /usr/lib/sdk/golang/bin
+  env:
+    CGO_ENABLED: '1'
+    GOTOOLCHAIN: local
+    GOPROXY: 'off'
+    GOCACHE: /run/build/grotz/go-cache
+
+modules:
+  - name: grotz
+    buildsystem: simple
+    build-commands:
+      - go build -buildvcs=false -trimpath -tags gnome -o grotz ./cmd/grotz
+      - install -Dm755 grotz /app/bin/grotz
+      - install -Dm755 packaging/flatpak/grotz-desktop /app/bin/grotz-desktop
+      - install -Dm644 packaging/flatpak/org.grotz.Grotz.desktop /app/share/applications/org.grotz.Grotz.desktop
+      - install -Dm644 packaging/flatpak/org.grotz.Grotz.metainfo.xml /app/share/metainfo/org.grotz.Grotz.metainfo.xml
+      - install -Dm644 packaging/flatpak/org.grotz.Grotz.svg /app/share/icons/hicolor/scalable/apps/org.grotz.Grotz.svg
+    sources:
+      - type: file
+        path: go.mod
+      - type: dir
+        path: cmd
+        dest: cmd
+      - type: dir
+        path: internal
+        dest: internal
+      - type: dir
+        path: packaging/flatpak
+        dest: packaging/flatpak

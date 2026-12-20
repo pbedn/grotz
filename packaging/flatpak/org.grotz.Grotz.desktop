@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Grotz
+Comment=Play Z-machine interactive fiction
+Exec=grotz-desktop %f
+Icon=org.grotz.Grotz
+Terminal=false
+Categories=Game;AdventureGame;
+Keywords=interactive fiction;text adventure;Infocom;Z-machine;

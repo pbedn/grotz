@@ -1,0 +1,33 @@
+# Local builds and release artifacts
+/grotz
+/build/
+/.flatpak-builder/
+*.flatpak
+*.test
+*.out
+
+# Game files, companion artwork, saves and local player data
+/testdata/
+*.[zZ][1-8]
+*.[zZ][bB][lL][oO][rR][bB]
+*.[bB][lL][oO][rR][bB]
+*.[bB][lL][bB]
+*.[mM][gG]1
+*.[fF][oO][nN]
+*.sav
+*.qzl
+*.qut
+*.log
+recent-stories.json
+appearance.ini
+
+# Local tools, settings and credentials
+/.agents/
+/.codex/
+/.idea/
+/.vscode/
+.env
+.env.*
+*.pem
+*.key
+*~
