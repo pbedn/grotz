@@ -2,7 +2,7 @@
 
 Grotz is a Linux interpreter for classic Infocom adventures and other Z-machine interactive fiction, with a GNOME desktop app and a terminal interface.
 
-![Grotz desktop design preview with an original sample story](docs/media/grotz-desktop-preview.png)
+<img src="docs/media/grotz-desktop-preview.png" alt="Grotz desktop playing an original sample story" width="680">
 
 ## Install
 
